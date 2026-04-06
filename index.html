@@ -1,0 +1,1855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ProShift Mechanics — Expert automotive repairs, comprehensive servicing & diagnostics in Rozelle. Serving Inner West Sydney with honest pricing & professional mechanical work. Call today: 0400 123 456.">
+  <meta name="keywords" content="mechanic Rozelle, car repairs Inner West, auto servicing Sydney, vehicle diagnostics, brake service, suspension repairs, logbook servicing, European cars, 4WD repairs">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="ProShift Mechanics | Professional Auto Repair Rozelle NSW">
+  <meta property="og:description" content="Expert automotive repairs and servicing in Rozelle NSW. Honest pricing, 4.6 star rating. All makes & models — diagnostics, brakes, suspension, logbook service.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
+  <link rel="canonical" href="https://proshiftmechanics.com.au/">
+  <title>ProShift Mechanics | Professional Auto Repair Rozelle NSW</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "ProShift Mechanics",
+    "image": "https://proshiftmechanics.com.au/assets/images/hero-workshop.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Unit 5/68 Victoria Road",
+      "addressLocality": "Rozelle",
+      "addressRegion": "NSW",
+      "postalCode": "2039",
+      "addressCountry": "AU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -33.8641,
+      "longitude": 151.1701
+    },
+    "telephone": "+61400123456",
+    "url": "https://proshiftmechanics.com.au",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "08:00",
+        "closes": "17:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:30",
+        "closes": "12:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "50",
+      "bestRating": "5"
+    },
+    "priceRange": "$$",
+    "description": "Professional automotive repairs and comprehensive mechanical servicing for all vehicle types in Inner West Sydney.",
+    "areaServed": ["Rozelle","Glebe","Lilyfield","Leichhardt","Annandale","Marrickville","Newtown","Inner West Sydney"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Automotive Services",
+      "itemListElement": [
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Transmission Repairs & Rebuilds"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"General Mechanical Repairs"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Logbook Servicing"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"European Vehicle Repairs"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Classic Vehicle Servicing"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"4WD & Light Commercial Repairs"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Brakes & Suspension"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Diagnostics & Engine Repairs"}}
+      ]
+    }
+  }
+  </script>
+
+  <style>
+    /* ================================================
+       CUSTOM PROPERTIES
+       ================================================ */
+    :root {
+      --bg-0: #0e0e0e;
+      --bg-1: #141414;
+      --bg-2: #1b1b1b;
+      --bg-3: #222222;
+      --bg-4: #282828;
+      --red:   #c9202b;
+      --red-h: #e0252f;
+      --red-d: #9e1820;
+      --steel: #5a7a8e;
+      --steel-l: #7a9db5;
+      --gold:  #d4a843;
+      --t1: #f0efed;
+      --t2: #a8a7a3;
+      --t3: #666660;
+      --border: rgba(255,255,255,0.07);
+      --border-m: rgba(255,255,255,0.13);
+      --fdisp: 'Bebas Neue', 'Barlow Condensed', sans-serif;
+      --fhead: 'Barlow Condensed', sans-serif;
+      --fbody: 'Barlow', sans-serif;
+      --ease: 0.24s ease;
+      --mw: 1300px;
+    }
+
+    /* ================================================
+       BASE RESET
+       ================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: var(--fbody); background: var(--bg-0); color: var(--t1); line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; }
+    .container { max-width: var(--mw); margin: 0 auto; padding: 0 28px; }
+
+    /* ================================================
+       ACCESSIBILITY
+       ================================================ */
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+
+    /* ================================================
+       TYPOGRAPHY HELPERS
+       ================================================ */
+    .sec-label {
+      font-family: var(--fhead);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--red);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .sec-label::before { content: ''; display: block; width: 28px; height: 2px; background: var(--red); flex-shrink: 0; }
+    .sec-title {
+      font-family: var(--fhead);
+      font-size: clamp(1.9rem, 3.8vw, 3rem);
+      font-weight: 700;
+      color: var(--t1);
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+    .sec-sub { font-size: 1.02rem; color: var(--t2); line-height: 1.72; max-width: 560px; }
+    .sec-header { margin-bottom: 52px; }
+
+    /* ================================================
+       BUTTONS
+       ================================================ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      font-family: var(--fhead);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      border: none;
+      transition: all var(--ease);
+      white-space: nowrap;
+      min-height: 48px;
+      border-radius: 2px;
+      text-decoration: none;
+    }
+    .btn svg { flex-shrink: 0; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-red:hover { background: var(--red-h); transform: translateY(-1px); box-shadow: 0 6px 22px rgba(201,32,43,0.38); }
+    .btn-outline { background: transparent; color: var(--t1); border: 1.5px solid var(--border-m); }
+    .btn-outline:hover { border-color: var(--red); color: var(--red); transform: translateY(-1px); }
+
+    /* ================================================
+       HEADER
+       ================================================ */
+    #hdr {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(14,14,14,0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: background var(--ease), box-shadow var(--ease);
+    }
+    #hdr.stuck { background: rgba(14,14,14,0.97); box-shadow: 0 4px 28px rgba(0,0,0,0.55); }
+    .hdr-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 20px;
+    }
+    .logo { display: flex; flex-direction: column; line-height: 1; flex-shrink: 0; }
+    .logo-dot { display: inline-block; width: 7px; height: 7px; background: var(--red); border-radius: 50%; margin-right: 5px; vertical-align: middle; position: relative; top: -1px; }
+    .logo-main { font-family: var(--fhead); font-size: 1.05rem; font-weight: 700; letter-spacing: 0.03em; color: var(--t1); }
+    .logo-sub  { font-family: var(--fhead); font-size: 0.65rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); margin-top: 2px; }
+    .hdr-nav { display: flex; align-items: center; gap: 2px; }
+    .hdr-nav a {
+      font-family: var(--fhead);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--t2);
+      padding: 8px 13px;
+      transition: color var(--ease);
+      position: relative;
+    }
+    .hdr-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 4px; left: 13px; right: 13px;
+      height: 1.5px;
+      background: var(--red);
+      transform: scaleX(0);
+      transition: transform var(--ease);
+      transform-origin: left;
+    }
+    .hdr-nav a:hover { color: var(--t1); }
+    .hdr-nav a:hover::after { transform: scaleX(1); }
+    .hdr-cta { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .hdr-phone {
+      font-family: var(--fhead);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--t2);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color var(--ease);
+    }
+    .hdr-phone svg { color: var(--red); }
+    .hdr-phone:hover { color: var(--t1); }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      padding: 10px;
+      min-width: 44px;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+    }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--t1); transition: all 0.28s ease; border-radius: 1px; }
+    .mob-menu {
+      display: none;
+      position: fixed;
+      top: 68px; left: 0; right: 0;
+      background: var(--bg-2);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 28px 24px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .mob-menu.open { display: flex; }
+    .mob-menu a {
+      font-family: var(--fhead);
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--t2);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      transition: color var(--ease);
+    }
+    .mob-menu a:last-of-type { border-bottom: none; }
+    .mob-menu a:hover { color: var(--red); }
+    .mob-cta { display: flex; gap: 10px; margin-top: 20px; }
+    .mob-cta .btn { flex: 1; justify-content: center; font-size: 0.84rem; padding: 13px 14px; }
+    .mob-cta .btn-outline {
+      border: 1.5px solid rgba(255,255,255,0.28);
+      color: var(--t1);
+      background: transparent;
+    }
+    .mob-cta .btn-outline:hover { border-color: var(--red); color: var(--red); }
+
+    /* ================================================
+       HERO
+       ================================================ */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 100px 0 64px;
+    }
+    .hero-bg { position: absolute; inset: 0; z-index: 0; }
+
+    /*
+    =====================================================
+    IMAGE SLOT — HERO BACKGROUND
+    File:  assets/images/hero-workshop.jpg
+    Desc:  Wide automotive workshop interior. Cars on hoists,
+           industrial lighting, dark and atmospheric. OR a dramatic
+           close-up of transmission gears/internals.
+    Size:  1920x1080px minimum. JPG compressed <300KB.
+    =====================================================
+    */
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/images/hero-workshop.jpg');
+      background-size: cover;
+      background-position: center 40%;
+      filter: brightness(0.28) saturate(0.7);
+    }
+    .hero-bg-grad {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, rgba(14,14,14,0.94) 0%, rgba(14,14,14,0.72) 55%, rgba(14,14,14,0.35) 100%);
+    }
+    .hero-stripe {
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, transparent 0%, var(--red) 30%, var(--red) 70%, transparent 100%);
+      z-index: 1;
+    }
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.018) 0px, rgba(255,255,255,0.018) 1px, transparent 1px, transparent 80px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0px, rgba(255,255,255,0.018) 1px, transparent 1px, transparent 80px);
+      z-index: 1;
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 780px; }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201,32,43,0.14);
+      border: 1px solid rgba(201,32,43,0.38);
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 28px;
+      font-family: var(--fhead);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+    .hero-pill-dot { width: 6px; height: 6px; background: var(--red); border-radius: 50%; animation: blink 2.2s infinite; }
+    @keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.45;transform:scale(1.4)} }
+    .hero-title {
+      font-family: var(--fdisp);
+      font-size: clamp(3.6rem, 9vw, 8.5rem);
+      line-height: 0.92;
+      letter-spacing: 0.015em;
+      color: var(--t1);
+      margin-bottom: 26px;
+    }
+    .hero-title .ln-red { color: var(--red); display: block; }
+    .hero-title .ln-sub { font-family: var(--fhead); font-size: 0.38em; font-weight: 500; letter-spacing: 0.1em; color: var(--steel-l); display: block; margin-top: 6px; }
+    .hero-body { font-size: clamp(0.97rem, 1.6vw, 1.15rem); color: var(--t2); line-height: 1.72; margin-bottom: 30px; max-width: 540px; }
+    .hero-body strong { color: var(--t1); font-weight: 600; }
+    .hero-stars { display: flex; align-items: center; gap: 10px; margin-bottom: 34px; }
+    .stars { display: flex; gap: 3px; }
+    .s { color: var(--gold); font-size: 1.05rem; line-height: 1; }
+    /* Proper partial star — 60% fill for the 4.6 rating */
+    .s-half {
+      position: relative;
+      display: inline-block;
+      font-size: 1.05rem;
+      line-height: 1;
+      color: rgba(212,168,67,0.22);
+    }
+    .s-half::before {
+      content: '\2605';
+      position: absolute;
+      left: 0; top: 0;
+      overflow: hidden;
+      width: 60%;
+      color: var(--gold);
+    }
+    .star-label { font-family: var(--fhead); font-size: 0.82rem; font-weight: 600; color: var(--t2); }
+    .star-label b { color: var(--t1); }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-scroll-cue {
+      position: absolute;
+      bottom: 30px; left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .hero-scroll-cue span { font-family: var(--fhead); font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--t3); }
+    .scroll-bar { width: 1px; height: 36px; background: linear-gradient(180deg,var(--t3),transparent); animation: scrollpulse 1.9s infinite; }
+    @keyframes scrollpulse { 0%,100%{opacity:0.25} 50%{opacity:0.85} }
+
+    /* ================================================
+       TRUST BAR
+       ================================================ */
+    #trust { background: var(--red); }
+    .trust-grid { display: grid; grid-template-columns: repeat(4,1fr); }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 22px;
+      border-right: 1px solid rgba(255,255,255,0.18);
+    }
+    .trust-item:last-child { border-right: none; }
+    .trust-ico svg { width: 24px; height: 24px; fill: rgba(255,255,255,0.88); }
+    .trust-copy b { display: block; font-family: var(--fhead); font-size: 0.92rem; font-weight: 700; color: #fff; line-height: 1.2; letter-spacing: 0.02em; }
+    .trust-copy span { font-family: var(--fhead); font-size: 0.74rem; color: rgba(255,255,255,0.72); letter-spacing: 0.02em; }
+
+    /* ================================================
+       SERVICES
+       ================================================ */
+    #services { padding: 96px 0; background: var(--bg-0); }
+    .svc-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .svc-card {
+      background: var(--bg-2);
+      padding: 0 0 32px;
+      position: relative;
+      overflow: hidden;
+      transition: background var(--ease);
+    }
+    .svc-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--red);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .svc-card:hover { background: var(--bg-3); }
+    .svc-card:hover::after { transform: scaleX(1); }
+
+    /*
+    =====================================================
+    SERVICE IMAGE SLOTS — all 800x450px JPG, <120KB each
+    1. assets/images/service-transmission.jpg
+       Disassembled gearbox on bench, gears and clutch visible.
+    2. assets/images/service-general.jpg
+       Mechanic working under a car bonnet, tools in hand.
+    3. assets/images/service-logbook.jpg
+       Car on hoist mid-service. Oil/filter change.
+    4. assets/images/service-diagnostics.jpg
+       OBD scan tool connected to vehicle, screen showing data.
+    5. assets/images/service-brakes.jpg
+       Brake disc, caliper, or suspension component close-up.
+    6. assets/images/service-classic.jpg
+       Classic Holden, Ford Capri, or vintage Aus car in workshop.
+    7. assets/images/service-european.jpg
+       BMW or Mercedes engine bay open in workshop.
+    8. assets/images/service-4wd.jpg
+       Toyota Hilux or LandCruiser on a hoist.
+    9. assets/images/service-engine.jpg
+       Engine rebuild or timing belt work on a bench.
+    =====================================================
+    */
+    .svc-img {
+      width: 100%;
+      aspect-ratio: 16/9;
+      overflow: hidden;
+      background: var(--bg-1);
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .svc-img img { width:100%; height:100%; object-fit:cover; transition: transform 0.42s ease; display:block; }
+    .svc-card:hover .svc-img img { transform: scale(1.04); }
+    .svc-img-ph {
+      width:100%; height:100%;
+      background: linear-gradient(140deg,#181818,#222);
+      display:flex; flex-direction:column; align-items:center; justify-content:center; gap:9px;
+    }
+    .svc-img-ph svg { width:36px; height:36px; opacity:0.14; }
+    .svc-img-ph em { font-family:var(--fhead); font-size:0.6rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.16); font-style:normal; }
+    .svc-body { padding: 0 28px; }
+    .svc-ico {
+      width:40px; height:40px;
+      background: rgba(201,32,43,0.09);
+      border: 1px solid rgba(201,32,43,0.2);
+      border-radius: 3px;
+      display:flex; align-items:center; justify-content:center;
+      margin-bottom: 14px;
+      transition: all var(--ease);
+    }
+    .svc-card:hover .svc-ico { background:rgba(201,32,43,0.18); border-color:rgba(201,32,43,0.38); }
+    .svc-ico svg { width:20px; height:20px; stroke:var(--red); fill:none; stroke-width:1.8; }
+    .svc-name { font-family:var(--fhead); font-size:1.15rem; font-weight:700; color:var(--t1); margin-bottom:10px; letter-spacing:0.02em; }
+    .svc-desc { font-size:0.87rem; color:var(--t2); line-height:1.67; margin-bottom:18px; }
+    .svc-link {
+      font-family:var(--fhead); font-size:0.73rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase;
+      color:var(--red); display:inline-flex; align-items:center; gap:5px; transition:gap var(--ease);
+    }
+    .svc-link:hover { gap:9px; }
+
+    /* ================================================
+       WHY CHOOSE US
+       ================================================ */
+    #why { padding: 96px 0; background: var(--bg-1); overflow: hidden; }
+    .why-wrap { display:grid; grid-template-columns:0.85fr 1.15fr; gap:72px; align-items:center; }
+    .why-img-col { position: relative; }
+
+    /*
+    =====================================================
+    IMAGE SLOT — DAVE IN WORKSHOP
+    File:  assets/images/dave-workshop.jpg
+    Desc:  Dave (owner) at work — transmission bench, under bonnet,
+           or talking to a customer. Genuine, skilled, approachable.
+    Size:  700x875px portrait. JPG <200KB.
+    =====================================================
+    */
+    .why-img { width:100%; aspect-ratio:4/5; overflow:hidden; background:var(--bg-3); position:relative; }
+    .why-img img { width:100%; height:100%; object-fit:cover; }
+    .why-img-ph {
+      width:100%; height:100%;
+      background:linear-gradient(145deg,#1a1a1a,#272727);
+      display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+    }
+    .why-img-ph svg { width:56px; height:56px; opacity:0.1; }
+    .why-img-ph em { font-family:var(--fhead); font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.15); font-style:normal; }
+    .why-badge {
+      position:absolute; bottom:-18px; right:-18px;
+      background:var(--red); padding:18px 22px; text-align:center; min-width:130px;
+    }
+    .why-badge b { display:block; font-family:var(--fdisp); font-size:2.6rem; color:#fff; line-height:1; }
+    .why-badge span { font-family:var(--fhead); font-size:0.64rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.78); }
+    .why-feats { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:38px; }
+    .why-feat { display:flex; gap:13px; align-items:flex-start; }
+    .why-feat-ico {
+      flex-shrink:0; width:38px; height:38px;
+      background:rgba(201,32,43,0.07); border:1px solid rgba(201,32,43,0.15);
+      display:flex; align-items:center; justify-content:center; margin-top:2px;
+    }
+    .why-feat-ico svg { width:17px; height:17px; stroke:var(--red); fill:none; stroke-width:2; }
+    .why-feat-txt b { display:block; font-family:var(--fhead); font-size:0.92rem; font-weight:700; color:var(--t1); margin-bottom:4px; }
+    .why-feat-txt p { font-size:0.83rem; color:var(--t2); line-height:1.57; }
+
+    /* ================================================
+       VEHICLES
+       ================================================ */
+    #vehicles { padding: 96px 0; background: var(--bg-0); }
+    .veh-intro { text-align:center; }
+    .veh-intro .sec-label { justify-content:center; }
+    .veh-intro .sec-sub { margin:0 auto; }
+    .veh-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:3px; margin-top:52px; }
+    .veh-card { position:relative; overflow:hidden; aspect-ratio:3/4; }
+    .veh-card-bg { position:absolute; inset:0; }
+    .veh-card-bg img {
+      width:100%; height:100%; object-fit:cover;
+      transition:transform 0.5s ease;
+      filter:brightness(0.48) saturate(0.65);
+    }
+    .veh-card:hover .veh-card-bg img { transform:scale(1.06); filter:brightness(0.58) saturate(0.8); }
+
+    /*
+    =====================================================
+    VEHICLE IMAGE SLOTS — all 600x800px portrait JPG
+    1. assets/images/vehicle-classic.jpg
+       Classic Holden, HQ, Ford, Torana — Australian muscle.
+    2. assets/images/vehicle-european.jpg
+       BMW 3/5 series, Mercedes C-class, Audi A4, or Porsche.
+    3. assets/images/vehicle-4wd.jpg
+       Toyota Hilux, LandCruiser, or similar 4WD.
+    4. assets/images/vehicle-passenger.jpg
+       Toyota Corolla, Hyundai i30, Mazda 3, or similar.
+    =====================================================
+    */
+    .veh-ph {
+      position:absolute; inset:0;
+      display:flex; align-items:center; justify-content:center;
+    }
+    .veh-ph em { font-family:var(--fhead); font-size:0.6rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.18); font-style:normal; }
+    .veh-overlay { position:absolute; inset:0; background:linear-gradient(180deg,transparent 38%,rgba(0,0,0,0.86) 100%); }
+    .veh-content { position:absolute; bottom:0; left:0; right:0; padding:22px 18px; }
+    .veh-tag { font-family:var(--fhead); font-size:0.62rem; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--red); margin-bottom:5px; }
+    .veh-name { font-family:var(--fhead); font-size:1.05rem; font-weight:700; color:#fff; }
+
+    /* ================================================
+       ABOUT / DAVE
+       ================================================ */
+    #about { padding: 96px 0; background: var(--bg-1); }
+    .about-wrap { display:grid; grid-template-columns:1.1fr 0.9fr; gap:72px; align-items:center; }
+    .about-body { margin-top:26px; display:flex; flex-direction:column; gap:17px; }
+    .about-body p { font-size:0.98rem; color:var(--t2); line-height:1.78; }
+    .about-body p strong { color:var(--t1); font-weight:600; }
+    .about-sig {
+      margin-top:34px; padding-top:26px; border-top:1px solid var(--border);
+      display:flex; align-items:center; gap:16px;
+    }
+    .sig-avatar {
+      width:52px; height:52px;
+      background:var(--red); border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--fdisp); font-size:1.5rem; color:#fff; flex-shrink:0;
+    }
+    .sig-text b { display:block; font-family:var(--fhead); font-size:0.98rem; font-weight:700; color:var(--t1); }
+    .sig-text span { font-family:var(--fhead); font-size:0.76rem; color:var(--t2); letter-spacing:0.04em; }
+    .about-img-col { position:relative; }
+
+    /*
+    =====================================================
+    IMAGE SLOT — WORKSHOP INTERIOR
+    File:  assets/images/workshop-interior.jpg
+    Desc:  Workshop interior: tool walls, hoists, Dave working.
+           Professional, well-equipped, authentic atmosphere.
+    Size:  700x933px portrait. JPG <200KB.
+    =====================================================
+    */
+    .about-img { width:100%; aspect-ratio:3/4; overflow:hidden; background:var(--bg-3); position:relative; }
+    .about-img img { width:100%; height:100%; object-fit:cover; }
+    .about-img-ph {
+      width:100%; height:100%;
+      background:linear-gradient(145deg,#1c1c1c,#252525);
+      display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+    }
+    .about-img-ph svg { width:52px; height:52px; opacity:0.1; stroke:white; fill:none; }
+    .about-img-ph em { font-family:var(--fhead); font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.15); font-style:normal; }
+    .about-stats {
+      position:absolute; bottom:0; left:0; right:0;
+      display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--border);
+    }
+    .astat { background:rgba(14,14,14,0.92); backdrop-filter:blur(6px); padding:16px 18px; text-align:center; }
+    .astat b { display:block; font-family:var(--fdisp); font-size:1.9rem; color:var(--red); line-height:1; }
+    .astat span { font-family:var(--fhead); font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--t3); }
+
+    /* ================================================
+       REVIEWS
+       ================================================ */
+    #reviews { padding: 96px 0; background: var(--bg-0); }
+    .rev-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .rev-card {
+      background:var(--bg-2); border:1px solid var(--border); padding:30px 26px;
+      position:relative; transition:all var(--ease);
+    }
+    .rev-card:hover { border-color:var(--border-m); transform:translateY(-3px); box-shadow:0 8px 32px rgba(0,0,0,0.38); }
+    .rev-card::before {
+      content:'"'; position:absolute; top:14px; right:22px;
+      font-family:var(--fdisp); font-size:5rem; color:rgba(201,32,43,0.07); line-height:1;
+    }
+    .rev-stars { display:flex; gap:3px; margin-bottom:14px; }
+    .rev-stars .s { font-size:0.88rem; }
+    .rev-text { font-size:0.89rem; color:var(--t2); line-height:1.72; margin-bottom:22px; font-style:italic; }
+    .rev-author { display:flex; align-items:center; gap:11px; padding-top:18px; border-top:1px solid var(--border); }
+    .rev-av {
+      width:38px; height:38px;
+      background:var(--bg-0); border:1px solid var(--border-m); border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--fhead); font-weight:700; font-size:0.86rem; color:var(--red); flex-shrink:0;
+    }
+    .rev-name { font-family:var(--fhead); font-size:0.88rem; font-weight:700; color:var(--t1); }
+    .rev-src  { font-family:var(--fhead); font-size:0.72rem; color:var(--t3); }
+    .rev-cta { text-align:center; margin-top:44px; }
+    .g-badge {
+      display:inline-flex; align-items:center; gap:14px;
+      background:var(--bg-2); border:1px solid var(--border); padding:14px 22px;
+    }
+    .g-badge-stars { display:flex; gap:3px; }
+    .g-badge-stars .s,
+    .g-badge-stars .s-half { font-size:1rem; }
+    .g-badge-txt b { display:block; font-family:var(--fhead); font-size:0.97rem; font-weight:700; color:var(--t1); }
+    .g-badge-txt span { font-size:0.74rem; color:var(--t3); }
+
+    /* ================================================
+       CONTACT
+       ================================================ */
+    #contact { padding: 96px 0; background: var(--bg-1); }
+    .contact-wrap { display:grid; grid-template-columns:1fr 1fr; gap:56px; }
+    .ci-block { display:flex; gap:16px; align-items:flex-start; }
+    .ci-icon {
+      width:42px; height:42px;
+      background:rgba(201,32,43,0.07); border:1px solid rgba(201,32,43,0.18);
+      display:flex; align-items:center; justify-content:center; flex-shrink:0;
+    }
+    .ci-icon svg { width:19px; height:19px; stroke:var(--red); fill:none; stroke-width:1.8; }
+    .ci-txt b { display:block; font-family:var(--fhead); font-size:0.7rem; letter-spacing:0.13em; text-transform:uppercase; color:var(--t3); margin-bottom:5px; }
+    .ci-txt a, .ci-txt p { font-size:0.93rem; color:var(--t1); line-height:1.58; transition:color var(--ease); }
+    .ci-txt a:hover { color:var(--red); }
+    .contact-info { display:flex; flex-direction:column; gap:28px; }
+    .hrs { display:flex; flex-direction:column; }
+    .hrs-row {
+      display:flex; justify-content:space-between; align-items:center;
+      font-size:0.88rem; padding:11px 0; border-bottom:1px solid var(--border);
+      gap:16px;
+    }
+    .hrs-row:last-child { border-bottom:none; }
+    .hrs-row .day { font-family:var(--fhead); color:var(--t2); flex-shrink:0; }
+    .hrs-row .time { font-family:var(--fhead); font-weight:700; color:var(--t1); text-align:right; }
+    .hrs-row .closed { color:var(--t3); font-weight:400; text-align:right; }
+    .map-wrap { margin-top:26px; border:1px solid var(--border); overflow:hidden; }
+    .map-wrap iframe {
+      width:100%; height:340px; display:block;
+      filter:grayscale(1) invert(0.88) brightness(0.88) contrast(1.05);
+    }
+    .cf-wrap { background:var(--bg-2); border:1px solid var(--border); padding:38px 34px; }
+    .cf-title { font-family:var(--fhead); font-size:1.45rem; font-weight:700; color:var(--t1); margin-bottom:5px; }
+    .cf-sub   { font-size:0.84rem; color:var(--t2); margin-bottom:26px; }
+    .form-row-2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .fg { margin-bottom:14px; }
+    .fg label {
+      display:block; font-family:var(--fhead); font-size:0.72rem; font-weight:600;
+      letter-spacing:0.1em; text-transform:uppercase; color:var(--t2); margin-bottom:6px;
+    }
+    .fg input, .fg textarea {
+      width:100%; background:var(--bg-1); border:1px solid var(--border-m);
+      color:var(--t1); padding:12px 14px; font-family:var(--fbody); font-size:0.93rem;
+      outline:none; transition:border-color var(--ease); appearance:none; border-radius:0; min-height:48px;
+    }
+    .fg textarea { min-height:115px; resize:vertical; }
+    .fg input:focus, .fg textarea:focus { border-color:var(--red); }
+    .fg input.err, .fg textarea.err { border-color:#d85555; }
+    .ferr { font-family:var(--fhead); font-size:0.72rem; color:#d85555; margin-top:3px; display:none; }
+    .ferr.show { display:block; }
+    .hp-field { position:absolute; left:-9999px; opacity:0; pointer-events:none; }
+    .form-btn { width:100%; margin-top:6px; justify-content:center; }
+    .form-note { font-size:0.72rem; color:var(--t3); text-align:center; margin-top:10px; }
+    .form-ok { display:none; text-align:center; padding:28px 16px; }
+    .form-ok.show { display:block; }
+    .form-ok-ico {
+      width:52px; height:52px; background:rgba(72,187,120,0.1); border:1px solid rgba(72,187,120,0.28);
+      border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 14px;
+    }
+    .form-ok-ico svg { width:26px; height:26px; stroke:#48bb78; fill:none; stroke-width:2; }
+    .form-ok h3 { font-family:var(--fhead); font-size:1.25rem; color:var(--t1); margin-bottom:8px; }
+    .form-ok p { font-size:0.87rem; color:var(--t2); }
+
+    /* ================================================
+       FOOTER
+       ================================================ */
+    #footer { background: #080808; border-top:1px solid var(--border); }
+    .footer-main {
+      padding:60px 0 36px;
+      display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:44px;
+    }
+    .ft-brand-tag { font-size:0.85rem; color:var(--t3); line-height:1.65; margin:14px 0 18px; }
+    .ft-contact-links { display:flex; flex-direction:column; gap:8px; }
+    .ft-contact-links a {
+      display:flex; align-items:center; gap:8px;
+      font-family:var(--fhead); font-size:0.86rem; color:var(--t2); transition:color var(--ease);
+    }
+    .ft-contact-links a svg { width:13px; height:13px; stroke:var(--red); fill:none; stroke-width:2; flex-shrink:0; }
+    .ft-contact-links a:hover { color:var(--red); }
+    .ft-col h4 {
+      font-family:var(--fhead); font-size:0.68rem; font-weight:700;
+      letter-spacing:0.18em; text-transform:uppercase; color:var(--t3); margin-bottom:16px;
+    }
+    .ft-links { display:flex; flex-direction:column; gap:7px; }
+    .ft-links a { font-family:var(--fhead); font-size:0.85rem; color:var(--t2); transition:color var(--ease); }
+    .ft-links a:hover { color:var(--red); }
+    .ft-hrs { display:flex; flex-direction:column; gap:5px; }
+    .ft-hr { display:flex; justify-content:space-between; gap:12px; font-family:var(--fhead); font-size:0.82rem; }
+    .ft-hr .day { color:var(--t2); }
+    .ft-hr .time { color:var(--t1); font-weight:600; }
+    .ft-hr .off { color:var(--t3); font-weight:400; }
+    .footer-bottom { border-top:1px solid var(--border); padding:22px 0; }
+    .footer-bottom-in { display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; }
+    .ft-copy { font-family:var(--fhead); font-size:0.76rem; color:var(--t3); }
+    .ft-seo  { font-size:0.72rem; color:var(--t3); max-width:560px; line-height:1.55; }
+
+    /* ================================================
+       FLOATING CALL BUTTON
+       ================================================ */
+    .float-call { position:fixed; bottom:22px; right:22px; z-index:890; }
+    .float-call a {
+      display:flex; align-items:center; gap:9px;
+      background:var(--red); color:#fff; padding:12px 20px; border-radius:50px;
+      font-family:var(--fhead); font-size:0.88rem; font-weight:700; letter-spacing:0.06em;
+      box-shadow:0 4px 18px rgba(201,32,43,0.42); transition:all var(--ease);
+    }
+    .float-call a:hover { transform:translateY(-2px); box-shadow:0 8px 26px rgba(201,32,43,0.52); }
+    .float-call svg { width:15px; height:15px; fill:#fff; }
+
+    /* ================================================
+       SECTION DIVIDER
+       ================================================ */
+    .redline { height:3px; background:linear-gradient(90deg,var(--red),transparent 80%); }
+
+    /* ================================================
+       FADE-UP REVEAL
+       ================================================ */
+    .fu { opacity:0; transform:translateY(22px); transition:opacity 0.58s ease, transform 0.58s ease; }
+    .fu.in { opacity:1; transform:translateY(0); }
+
+    /* ================================================
+       RESPONSIVE — TABLET <= 1080px
+       ================================================ */
+    @media (max-width: 1080px) {
+      .svc-grid  { grid-template-columns:repeat(2,1fr); }
+      .veh-grid  { grid-template-columns:repeat(2,1fr); }
+      .why-wrap  { grid-template-columns:1fr; gap:44px; }
+      .why-img-col { max-width:480px; }
+      .about-wrap { grid-template-columns:1fr; gap:44px; }
+      .footer-main { grid-template-columns:1fr 1fr; gap:32px; }
+      .trust-grid { grid-template-columns:repeat(2,1fr); }
+      .trust-item:nth-child(2) { border-right:none; }
+      .trust-item:nth-child(3),
+      .trust-item:nth-child(4) { border-top:1px solid rgba(255,255,255,0.15); }
+      .trust-item:nth-child(4) { border-right:none; }
+      .rev-grid { grid-template-columns:repeat(2,1fr); }
+      .contact-wrap { grid-template-columns:1fr; }
+    }
+
+    /* ================================================
+       RESPONSIVE — MOBILE <= 768px
+       ================================================ */
+    @media (max-width: 768px) {
+      /* Header — hide nav, phone label, both CTAs; show only logo + hamburger */
+      .hdr-nav, .hdr-phone, .hdr-cta .btn-outline, .hdr-cta .btn-red { display:none; }
+      .hamburger { display:flex; }
+      .hdr-inner { height:58px; }
+      .mob-menu { top:58px; }
+      .logo-main { font-size:0.9rem; }
+      .logo-sub { font-size:0.6rem; }
+
+      /* Hero — full screen height, content anchored near top not centred */
+      #hero {
+        min-height: 100svh;
+        min-height: 100vh;
+        padding: 74px 0 52px; /* 58px header + 16px gap — snug but not cramped */
+        display: flex;
+        align-items: flex-start;
+      }
+      .hero-content { display:flex; flex-direction:column; justify-content:center; gap:4px; }
+      .hero-title { font-size:clamp(3rem,13vw,5rem); margin-bottom:20px; }
+      .hero-pill { font-size:0.66rem; padding:5px 13px; margin-bottom:22px; }
+      /* Restore a shorter version of the body text — gives the hero substance */
+      .hero-body {
+        display:block;
+        font-size:0.9rem;
+        line-height:1.65;
+        margin-bottom:22px;
+        color:var(--t2);
+      }
+      .hero-stars { margin-bottom:26px; }
+      .hero-scroll-cue { display:flex; } /* bring it back on mobile — hero fills screen so hint helps */
+      .hero-actions { flex-direction:column; gap:10px; }
+      .hero-actions .btn { width:100%; justify-content:center; padding:15px 20px; font-size:0.92rem; }
+
+      /* Trust bar — tighter padding */
+      .trust-item { padding:14px 16px; gap:10px; }
+      .trust-ico svg { width:20px; height:20px; }
+      .trust-copy b { font-size:0.84rem; }
+      .trust-copy span { font-size:0.68rem; }
+
+      /* Services — single column, hide descriptions to reduce scroll */
+      .svc-grid { grid-template-columns:1fr; }
+      .svc-desc { display:none; }
+      .svc-img { aspect-ratio:21/9; } /* shorter on mobile */
+      .svc-body { padding:0 20px 0; }
+      .svc-name { font-size:1.05rem; margin-bottom:12px; }
+
+      /* Why section */
+      .why-feats { grid-template-columns:1fr; gap:18px; }
+      /* Hide why-feat body copy on mobile — just show the bold label */
+      .why-feat-txt p { display:none; }
+      .why-feat { align-items:center; }
+      .why-feat-ico { margin-top:0; }
+
+      /* Vehicles */
+      .veh-grid { grid-template-columns:1fr 1fr; }
+
+      /* About — hide 3rd and 4th paragraphs on mobile */
+      .about-body p:nth-child(n+3) { display:none; }
+
+      /* Reviews — single col */
+      .rev-grid { grid-template-columns:1fr; }
+
+      /* Sections — tighter padding */
+      #services, #why, #vehicles, #about, #reviews, #contact { padding:52px 0; }
+      .sec-header { margin-bottom:30px; }
+      .sec-title { font-size:clamp(1.6rem,6vw,2.2rem); }
+
+      /* Footer */
+      .footer-main { grid-template-columns:1fr; gap:28px; }
+      .footer-bottom-in { flex-direction:column; align-items:center; text-align:center; }
+      .cf-wrap { padding:24px 18px; }
+      .form-row-2 { grid-template-columns:1fr; }
+    }
+
+    /* ================================================
+       RESPONSIVE — SMALL MOBILE <= 480px
+       ================================================ */
+    @media (max-width: 480px) {
+      .veh-grid { grid-template-columns:1fr 1fr; }
+      .why-badge { right:0; bottom:-12px; }
+      .container { padding:0 16px; }
+      /* Floating call button — icon only to save space */
+      .float-call a span { display:none; }
+      .float-call a { padding:14px; border-radius:50%; }
+      .float-call svg { width:18px; height:18px; }
+      /* Trust bar — stack to 1 col on very small screens */
+      .trust-grid { grid-template-columns:1fr; }
+      .trust-item { border-right:none !important; border-top:1px solid rgba(255,255,255,0.15); }
+      .trust-item:first-child { border-top:none; }
+      /* Hero — slightly tighter title on very small phones, keep body text short */
+      .hero-title { font-size:clamp(2.8rem,12.5vw,4rem); line-height:0.9; }
+      .hero-body { font-size:0.86rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ====================================================
+     HEADER
+     ==================================================== -->
+<header id="hdr" role="banner">
+  <div class="container">
+    <div class="hdr-inner">
+
+      <a href="#hero" class="logo" aria-label="ProShift Mechanics — Home">
+        <span class="logo-main"><span class="logo-dot" aria-hidden="true"></span>ProShift</span>
+        <span class="logo-sub">Mechanics</span>
+      </a>
+
+      <nav class="hdr-nav" role="navigation" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="hdr-cta">
+        <a href="tel:+61400123456" class="hdr-phone" aria-label="Call us: 0400 123 456">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          0400 123 456
+        </a>
+        <a href="tel:+61400123456" class="btn btn-red" aria-label="Call ProShift Mechanics now">Call Now</a>
+        <a href="#contact" class="btn btn-outline">Enquire</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mob-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<nav class="mob-menu" id="mob-menu" role="navigation" aria-label="Mobile navigation">
+  <a href="#services" class="mnl">Services</a>
+  <a href="#about"    class="mnl">About</a>
+  <a href="#reviews"  class="mnl">Reviews</a>
+  <a href="#contact"  class="mnl">Contact</a>
+  <div class="mob-cta">
+    <a href="tel:+61400123456" class="btn btn-red">Call 0400 123 456</a>
+    <a href="#contact" class="btn btn-outline">Get a Quote</a>
+  </div>
+</nav>
+
+
+<main>
+
+<!-- ====================================================
+     HERO
+     ==================================================== -->
+<section id="hero" aria-labelledby="hero-h1">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-bg-img"></div>
+    <div class="hero-bg-grad"></div>
+    <div class="hero-grid-lines"></div>
+  </div>
+  <div class="hero-stripe" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-pill" aria-label="Serving Rozelle and Inner West Sydney">
+        <span class="hero-pill-dot" aria-hidden="true"></span>
+        Rozelle &bull; Inner West &bull; Sydney
+      </div>
+
+      <h1 class="hero-title" id="hero-h1">
+        Professional
+        <span class="ln-red">Auto Repairs.</span>
+        <span class="ln-sub">Honest Mechanics You Can Trust.</span>
+      </h1>
+
+      <p class="hero-body">
+        <strong>Expert automotive repairs, comprehensive servicing, and advanced diagnostics</strong> at Unit 5/68 Victoria Road, Rozelle. Our experienced team services everything — daily commuters, European prestige, classic cars, and hard-working 4WDs.
+      </p>
+
+      <div class="hero-stars" aria-label="4.6 star Google rating">
+        <div class="stars" aria-hidden="true">
+          <span class="s">&#9733;</span><span class="s">&#9733;</span><span class="s">&#9733;</span><span class="s">&#9733;</span><span class="s-half">&#9733;</span>
+        </div>
+        <p class="star-label"><b>4.6 Stars</b> on Google &mdash; Trusted by Sydney drivers</p>
+      </div>
+
+      <div class="hero-actions">
+        <a href="tel:+61400123456" class="btn btn-red" aria-label="Call 0400 123 456 now">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now &mdash; 0400 123 456
+        </a>
+        <a href="#contact" class="btn btn-outline" aria-label="Get a free quote">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-bar"></div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     TRUST BAR
+     ==================================================== -->
+<div id="trust" role="complementary" aria-label="Why customers trust us">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <div class="trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <div class="trust-copy"><b>4.6 Star Rating</b><span>Verified Google Reviews</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div class="trust-copy"><b>Honest, Fair Pricing</b><span>No surprise bills, ever</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+        <div class="trust-copy"><b>Expert Diagnostics</b><span>Advanced computer analysis</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+        <div class="trust-copy"><b>Serving Inner West</b><span>Rozelle &bull; Glebe &bull; Leichhardt</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ====================================================
+     SERVICES
+     ==================================================== -->
+<section id="services" aria-labelledby="svc-h2">
+  <div class="container">
+    <div class="sec-header fu">
+      <p class="sec-label">What We Do</p>
+      <h2 class="sec-title" id="svc-h2">Our Services</h2>
+      <p class="sec-sub">From transmission rebuilds to logbook services — every job done with honesty and skill. No job too complex, no question too small.</p>
+    </div>
+
+    <div class="svc-grid" role="list">
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-transmission.jpg" alt="Transmission rebuild and repair service at ProShift Mechanics" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3 class="svc-name">Transmission Repairs &amp; Rebuilds</h3>
+          <p class="svc-desc">Our core specialty. We rebuild, recondition and repair automatic and manual transmissions across all makes and models. From modern units to decades-old Australian classics — if it shifts, we fix it right.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about transmission repairs">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-general.jpg" alt="General mechanical repairs at ProShift Mechanics workshop" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/></svg></div>
+          <h3 class="svc-name">General Mechanical Repairs</h3>
+          <p class="svc-desc">Comprehensive mechanical repairs for all vehicle types. Whether it's a rattling noise, a warning light, or a known issue — we diagnose it properly and fix it right the first time, without upselling work you don't need.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about mechanical repairs">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-logbook.jpg" alt="Logbook servicing keeping your warranty valid at ProShift Mechanics" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+          <h3 class="svc-name">Logbook Servicing</h3>
+          <p class="svc-desc">Manufacturer-compliant logbook services that keep your new car warranty intact. We use quality parts, complete all required checks, and stamp your logbook — no dealer markup, no compromise on quality.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about logbook servicing">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-diagnostics.jpg" alt="Electronic vehicle diagnostics and troubleshooting at ProShift Mechanics" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <h3 class="svc-name">Diagnostics &amp; Troubleshooting</h3>
+          <p class="svc-desc">Advanced electronic diagnostics for all modern vehicles. We identify the root cause, not just the symptom — so your repair is targeted, cost-effective, and solved the first time.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about vehicle diagnostics">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-brakes.jpg" alt="Brake and suspension repairs at ProShift Mechanics" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="7"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+          <h3 class="svc-name">Brakes &amp; Suspension</h3>
+          <p class="svc-desc">Safety-critical work done properly. Brake pads, rotors, calipers, shocks, struts and steering components — inspected thoroughly and replaced to spec when needed, and not before.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about brakes and suspension">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-classic.jpg" alt="Classic and vintage vehicle servicing at ProShift Mechanics" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v5"/><circle cx="16" cy="17" r="3"/><circle cx="7" cy="17" r="3"/></svg></div>
+          <h3 class="svc-name">Classic &amp; Vintage Vehicles</h3>
+          <p class="svc-desc">We have hands-on experience with Australian muscle cars, vintage European imports, and classic machines. Old cars deserve proper mechanics who care about quality work.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about classic vehicle servicing">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-european.jpg" alt="European vehicle specialist repairs — BMW Mercedes Audi at ProShift Mechanics" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg></div>
+          <h3 class="svc-name">European Vehicle Specialists</h3>
+          <p class="svc-desc">BMW, Mercedes-Benz, Audi, Volkswagen, Porsche and more. We understand the demands of European engineering and service these vehicles with the correct tools, parts and technical knowledge.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about European vehicle repairs">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-4wd.jpg" alt="4WD and light commercial vehicle repairs at ProShift Mechanics" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M7 7V5M17 7V5M2 12h20"/></svg></div>
+          <h3 class="svc-name">4WD &amp; Light Commercial</h3>
+          <p class="svc-desc">Hilux, LandCruiser, vans and light trucks — we understand what working vehicles go through. Reliable repairs and servicing that keep your 4WD and commercial fleet operating at full capacity.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about 4WD repairs">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+      <article class="svc-card fu" role="listitem">
+        <div class="svc-img">
+          <img src="assets/images/service-engine.jpg" alt="Engine and drivetrain repairs at ProShift Mechanics Rozelle NSW" loading="lazy">
+        </div>
+        <div class="svc-body">
+          <div class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg></div>
+          <h3 class="svc-name">Engine &amp; Drivetrain Repairs</h3>
+          <p class="svc-desc">Timing belts, head gaskets, diff repairs, and full drivetrain servicing. We take on the complex engine work that requires real experience — and we get it done to a standard you'll notice.</p>
+          <a href="#contact" class="svc-link" aria-label="Enquire about engine repairs">Enquire Now &rarr;</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<div class="redline"></div>
+
+
+<!-- ====================================================
+     WHY CHOOSE US
+     ==================================================== -->
+<section id="why" aria-labelledby="why-h2">
+  <div class="container">
+    <div class="why-wrap">
+
+      <div class="why-img-col fu">
+        <div class="why-img">
+          <img src="assets/images/dave-workshop.jpg" alt="ProShift Mechanics team workshop and equipment" loading="lazy">
+        </div>
+        <div class="why-badge" aria-label="4.6 star Google rating">
+          <b>4.6<span style="font-size:1.4rem;">&#9733;</span></b>
+          <span>Google Rating</span>
+        </div>
+      </div>
+
+      <div class="why-content">
+        <div class="fu">
+          <p class="sec-label">Why Choose Us</p>
+          <h2 class="sec-title" id="why-h2">A Workshop Built on Honesty</h2>
+          <p class="sec-sub">The best mechanics earn their reputation the same way — by doing the job right, being straight about what it costs, and never recommending work that isn't needed. That's the standard here.</p>
+        </div>
+
+        <div class="why-feats fu">
+          <div class="why-feat">
+            <div class="why-feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div class="why-feat-txt">
+              <b>Transparent Pricing</b>
+              <p>You know what it costs before any work begins. No hidden extras, no vague estimates, no surprises on collection.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+            <div class="why-feat-txt">
+              <b>Complete Range of Services</b>
+              <p>From logbook servicing to major repairs — diagnostics, brakes, suspension, transmissions, and engines. We do it all to the highest standard.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div class="why-feat-txt">
+              <b>Reliable Turnaround</b>
+              <p>We respect your time. Repairs are completed properly and as promptly as possible — and you'll be kept in the loop throughout.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <div class="why-feat-txt">
+              <b>Experienced Team</b>
+              <p>Our qualified mechanics have years of experience across all makes and models. You get professional service, every time.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v5"/><circle cx="16" cy="17" r="3"/><circle cx="7" cy="17" r="3"/></svg></div>
+            <div class="why-feat-txt">
+              <b>All Vehicle Types</b>
+              <p>Daily drivers, European prestige cars, classic vehicles, 4WDs — we service and repair everything with the same care and expertise.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="why-feat-txt">
+              <b>Quality You Can Feel</b>
+              <p>Every repair is completed with care and competence. Quality parts, proper technique, and a result you'll notice from the first drive.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     VEHICLES
+     ==================================================== -->
+<section id="vehicles" aria-labelledby="veh-h2">
+  <div class="container">
+    <div class="veh-intro sec-header fu">
+      <p class="sec-label">All Makes &amp; Models</p>
+      <h2 class="sec-title" id="veh-h2">Vehicles We Service</h2>
+      <p class="sec-sub">Classic Australiana to European prestige. Daily commuters to hard-working 4WDs. If it has an engine, we can help.</p>
+    </div>
+
+    <div class="veh-grid" role="list">
+
+      <div class="veh-card fu" role="listitem">
+        <div class="veh-card-bg" aria-hidden="true">
+          <img src="assets/images/vehicle-classic.jpg" alt="Classic and vintage Australian car serviced at ProShift Mechanics">
+        </div>
+        <div class="veh-overlay" aria-hidden="true"></div>
+        <div class="veh-content">
+          <p class="veh-tag">Heritage &amp; Classic</p>
+          <h3 class="veh-name">Classic &amp; Vintage</h3>
+        </div>
+      </div>
+
+      <div class="veh-card fu" role="listitem">
+        <div class="veh-card-bg" aria-hidden="true">
+          <img src="assets/images/vehicle-european.jpg" alt="European prestige car — BMW Mercedes Audi Porsche serviced at ProShift Mechanics">
+        </div>
+        <div class="veh-overlay" aria-hidden="true"></div>
+        <div class="veh-content">
+          <p class="veh-tag">BMW &bull; Mercedes &bull; Audi &bull; Porsche</p>
+          <h3 class="veh-name">European Prestige</h3>
+        </div>
+      </div>
+
+      <div class="veh-card fu" role="listitem">
+        <div class="veh-card-bg" aria-hidden="true">
+          <img src="assets/images/vehicle-4wd.jpg" alt="4WD and light commercial vehicle — Toyota Hilux LandCruiser serviced at ProShift Mechanics">
+        </div>
+        <div class="veh-overlay" aria-hidden="true"></div>
+        <div class="veh-content">
+          <p class="veh-tag">Hilux &bull; LandCruiser &bull; Commercial</p>
+          <h3 class="veh-name">4WD &amp; Light Commercial</h3>
+        </div>
+      </div>
+
+      <div class="veh-card fu" role="listitem">
+        <div class="veh-card-bg" aria-hidden="true">
+          <img src="assets/images/vehicle-passenger.jpg" alt="Everyday passenger car serviced at ProShift Mechanics — Toyota Hyundai Mazda">
+        </div>
+        <div class="veh-overlay" aria-hidden="true"></div>
+        <div class="veh-content">
+          <p class="veh-tag">Toyota &bull; Hyundai &bull; Mazda &amp; More</p>
+          <h3 class="veh-name">Everyday Passenger Cars</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="redline"></div>
+
+
+<!-- ====================================================
+     ABOUT / MEET DAVE
+     ==================================================== -->
+<section id="about" aria-labelledby="about-h2">
+  <div class="container">
+    <div class="about-wrap">
+
+      <div class="about-content fu">
+        <p class="sec-label">About Us</p>
+        <h2 class="sec-title" id="about-h2">Built on Experience.<br>Run on Honesty.</h2>
+
+        <div class="about-body">
+          <p>ProShift Mechanics is an independent workshop in Rozelle with a clear focus: do the job right, charge a fair price, and give every customer the kind of straight-talking service they deserve from a professional mechanic.</p>
+          <p><strong>Our team brings decades of combined hands-on experience</strong> across all vehicle types and mechanical specialisations. From routine logbook servicing to complex transmission rebuilds, diagnostic troubleshooting to suspension repairs — we handle it all with the same professional approach.</p>
+          <p>Whether you bring in a brand-new daily driver or a vintage machine that needs careful handling, it receives the same level of care and expertise. <strong>That consistency is what keeps customers coming back for years.</strong></p>
+          <p>Our approach is simple: tell you what's wrong, tell you what it costs, fix it properly. No upselling work you don't need. No vague estimates. No runaround. Just honest mechanical work from people who take genuine pride in the outcome.</p>
+          <p>We serve Rozelle and the broader Inner West — Glebe, Leichhardt, Marrickville and beyond. Customers regularly travel further than they need to, because when you find honest mechanics, you don't switch.</p>
+        </div>
+
+        <div class="about-sig">
+          <div class="sig-avatar" aria-hidden="true">P</div>
+          <div class="sig-text">
+            <b>ProShift Team</b>
+            <span>Professional Mechanics &mdash; ProShift Mechanics Rozelle</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-img-col fu">
+        <div class="about-img">
+          <img src="assets/images/workshop-interior.jpg" alt="Inside the ProShift Mechanics workshop in Rozelle" loading="lazy">
+          <div class="about-stats" aria-label="Workshop at a glance">
+            <div class="astat"><b>4.6<span style="font-size:1rem;">&#9733;</span></b><span>Google Rating</span></div>
+            <div class="astat"><b>All</b><span>Makes &amp; Models</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ====================================================
+     REVIEWS
+     ==================================================== -->
+<section id="reviews" aria-labelledby="rev-h2">
+  <div class="container">
+    <div class="sec-header fu">
+      <p class="sec-label">Real Reviews</p>
+      <h2 class="sec-title" id="rev-h2">What Customers Say</h2>
+      <p class="sec-sub">Genuine Google reviews from real customers across Rozelle and the Inner West.</p>
+    </div>
+
+    <div class="rev-grid" role="list">
+
+      <article class="rev-card fu" role="listitem" aria-label="Review from Marcus">
+        <div class="rev-stars" aria-label="5 stars">
+          <span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span>
+        </div>
+        <p class="rev-text">"When you find good, honest, fair mechanics you stick with them. The team diagnosed my 4WD issues quickly and fairly — it didn't cost an arm and a leg. Even though I have closer options, I'll always bring my Hilux to ProShift."</p>
+        <div class="rev-author">
+          <div class="rev-av" aria-hidden="true">M</div>
+          <div><p class="rev-name">Marcus</p><p class="rev-src">Google Review &bull; Toyota Hilux Owner</p></div>
+        </div>
+      </article>
+
+      <article class="rev-card fu" role="listitem" aria-label="Review from Sarah">
+        <div class="rev-stars" aria-label="5 stars">
+          <span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span>
+        </div>
+        <p class="rev-text">"The team's work on my Hyundai was absolutely amazing. The repair was done perfectly and it's still running smooth today. I've been coming here for five years and wouldn't look elsewhere. Highly recommend ProShift to anyone looking for a reliable mechanic!"</p>
+        <div class="rev-author">
+          <div class="rev-av" aria-hidden="true">S</div>
+          <div><p class="rev-name">Sarah W.</p><p class="rev-src">Google Review &bull; Hyundai iX35 &bull; 5 Years</p></div>
+        </div>
+      </article>
+
+      <article class="rev-card fu" role="listitem" aria-label="Review from James">
+        <div class="rev-stars" aria-label="5 stars">
+          <span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span>
+        </div>
+        <p class="rev-text">"Great experiences every time. The team is fair, honest and takes real pride in their work. They fully rebuilt my transmission and my classic Holden is running perfectly. Especially great with older cars. Highly recommend ProShift!"</p>
+        <div class="rev-author">
+          <div class="rev-av" aria-hidden="true">J</div>
+          <div><p class="rev-name">James K.</p><p class="rev-src">Google Review &bull; Classic Holden</p></div>
+        </div>
+      </article>
+
+      <article class="rev-card fu" role="listitem" aria-label="Review from Robert">
+        <div class="rev-stars" aria-label="5 stars">
+          <span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span>
+        </div>
+        <p class="rev-text">"Great team of genuine, professional mechanics. They repaired my BMW in a single day and there have been no issues since. ProShift is now my go-to mechanic for all my work."</p>
+        <div class="rev-author">
+          <div class="rev-av" aria-hidden="true">R</div>
+          <div><p class="rev-name">Robert T.</p><p class="rev-src">Google Review &bull; BMW Owner</p></div>
+        </div>
+      </article>
+
+      <article class="rev-card fu" role="listitem" aria-label="Review from Rebecca">
+        <div class="rev-stars" aria-label="5 stars">
+          <span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span>
+        </div>
+        <p class="rev-text">"Professional, efficient and very affordable. After inspection I was told exactly what needed doing and why — they even showed me the old parts. Soon as I drove away, my car felt like new. Great service from the whole team!"</p>
+        <div class="rev-author">
+          <div class="rev-av" aria-hidden="true">R</div>
+          <div><p class="rev-name">Rebecca P.</p><p class="rev-src">Google Review &bull; Suspension Service</p></div>
+        </div>
+      </article>
+
+      <article class="rev-card fu" role="listitem" aria-label="Review from David">
+        <div class="rev-stars" aria-label="5 stars">
+          <span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span><span class="s" aria-hidden="true">&#9733;</span>
+        </div>
+        <p class="rev-text">"Absolutely amazing team. They looked at my car, took it for a drive, and told us exactly where the issue was. Honest mechanics — very rare to find in this industry. I have complete trust in ProShift."</p>
+        <div class="rev-author">
+          <div class="rev-av" aria-hidden="true">D</div>
+          <div><p class="rev-name">David N.</p><p class="rev-src">Google Review &bull; Diagnostics</p></div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="rev-cta fu">
+      <div class="g-badge" aria-label="4.6 star Google rating for ProShift Mechanics">
+        <div class="g-badge-stars" aria-hidden="true">
+          <span class="s">&#9733;</span><span class="s">&#9733;</span><span class="s">&#9733;</span><span class="s">&#9733;</span><span class="s-half">&#9733;</span>
+        </div>
+        <div class="g-badge-txt">
+          <b>4.6 Stars on Google</b>
+          <span>ProShift Mechanics Rozelle</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ====================================================
+     CONTACT & LOCATION
+     ==================================================== -->
+<section id="contact" aria-labelledby="contact-h2">
+  <div class="container">
+    <div class="sec-header fu">
+      <p class="sec-label">Get In Touch</p>
+      <h2 class="sec-title" id="contact-h2">Contact &amp; Location</h2>
+      <p class="sec-sub">Located on Victoria Road in Rozelle, with easy access from the Inner West. Call, enquire online, or drop by during business hours.</p>
+    </div>
+
+    <div class="contact-wrap">
+
+      <div class="contact-info fu">
+
+        <div class="ci-block">
+          <div class="ci-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="ci-txt">
+            <b>Address</b>
+            <a href="https://maps.google.com/?q=Unit+5/68+Victoria+Road+Rozelle+NSW+2039" target="_blank" rel="noopener noreferrer" aria-label="Get directions to ProShift Mechanics">
+              Unit 5/68 Victoria Road<br>Rozelle NSW 2039
+            </a>
+          </div>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.89 9.11a19.79 19.79 0 01-3.07-8.67A2 2 0 012.81 2.5h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 10.14a16 16 0 006 6l1-1.06a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div class="ci-txt">
+            <b>Phone</b>
+            <a href="tel:+61400123456" aria-label="Call ProShift Mechanics">0400 123 456</a>
+          </div>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="ci-txt">
+            <b>Opening Hours</b>
+            <div class="hrs" role="list">
+              <div class="hrs-row" role="listitem"><span class="day">Monday &ndash; Friday</span><span class="time">8:00am &ndash; 5:30pm</span></div>
+              <div class="hrs-row" role="listitem"><span class="day">Saturday</span><span class="time">8:30am &ndash; 12:00pm</span></div>
+              <div class="hrs-row" role="listitem"><span class="day">Sunday</span><span class="time closed">Closed</span></div>
+              <div class="hrs-row" role="listitem"><span class="day">Public Holidays</span><span class="time closed">Hours may vary</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3314.3743419816673!2d151.1668234!3d-33.8652778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12bad6d1d8c6e9%3A0x8f68f69c5b5b5b5b!2s68%20Victoria%20Rd%2C%20Rozelle%20NSW%202039!5e0!3m2!1sen!2sau!4v1234567890"
+            width="600"
+            height="340"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="ProShift Mechanics location map"
+            aria-label="Google Map showing Unit 5/68 Victoria Road Rozelle NSW 2039">
+          </iframe>
+        </div>
+
+      </div>
+
+      <!-- Enquiry Form -->
+      <div class="cf-wrap fu">
+        <h3 class="cf-title">Send an Enquiry</h3>
+        <p class="cf-sub">Fill in the form below and our team will get back to you promptly.</p>
+
+        <div class="form-ok" id="form-ok" role="alert" aria-live="polite">
+          <div class="form-ok-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Thanks for your enquiry!</h3>
+          <p>We will be in touch with you soon.</p>
+        </div>
+
+        <!--
+          ====================================================
+          NETLIFY FORMS — ZERO CONFIGURATION REQUIRED
+          This form is pre-configured for Netlify Forms.
+          When deployed to Netlify, form submissions are
+          captured automatically in your Netlify dashboard
+          under Forms > enquiry. No API keys needed.
+
+          Netlify will also send email notifications —
+          configure the email address in:
+          Netlify Dashboard > Forms > Notifications
+
+          SPAM: Netlify's built-in honeypot (bot-field) is
+          already wired up below — no extra setup needed.
+          ====================================================
+        -->
+        <form
+          id="enquiry-form"
+          name="enquiry"
+          method="POST"
+          data-netlify="true"
+          data-netlify-honeypot="bot-field"
+          novalidate
+          aria-label="Enquiry form"
+        >
+          <!-- Required by Netlify Forms -->
+          <input type="hidden" name="form-name" value="enquiry">
+
+          <!-- Netlify honeypot — hidden from humans, catches bots -->
+          <p class="hp-field" aria-hidden="true">
+            <label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <div class="form-row-2">
+            <div class="fg">
+              <label for="f-name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="f-name" name="name" placeholder="John Smith" required autocomplete="name" aria-required="true">
+              <p class="ferr" id="ferr-name" role="alert">Please enter your name.</p>
+            </div>
+            <div class="fg">
+              <label for="f-email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="f-email" name="email" placeholder="john@example.com" required autocomplete="email" aria-required="true">
+              <p class="ferr" id="ferr-email" role="alert">Please enter a valid email.</p>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="fg">
+              <label for="f-phone">Phone Number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="f-phone" name="phone" placeholder="04xx xxx xxx" required autocomplete="tel" aria-required="true">
+              <p class="ferr" id="ferr-phone" role="alert">Please enter your phone number.</p>
+            </div>
+            <div class="fg">
+              <label for="f-vehicle">Vehicle <span style="text-transform:none;font-weight:400;color:var(--t3)">(optional)</span></label>
+              <input type="text" id="f-vehicle" name="vehicle" placeholder="e.g. 2018 Toyota Hilux" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="fg">
+            <label for="f-message">Your Message <span aria-hidden="true">*</span></label>
+            <textarea id="f-message" name="message" placeholder="Tell us what's happening with your vehicle, what service you need, or any questions you have..." required aria-required="true"></textarea>
+            <p class="ferr" id="ferr-message" role="alert">Please describe your enquiry.</p>
+          </div>
+
+          <button type="submit" class="btn btn-red form-btn" id="submit-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Enquiry
+          </button>
+          <p class="form-note">We aim to respond within one business day.</p>
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ====================================================
+     FOOTER
+     ==================================================== -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-main">
+
+      <div class="ft-brand-col">
+        <a href="#hero" class="logo" aria-label="ProShift Mechanics">
+          <span class="logo-main"><span class="logo-dot" aria-hidden="true"></span>ProShift</span>
+          <span class="logo-sub">Mechanics</span>
+        </a>
+        <p class="ft-brand-tag">Professional auto repairs and maintenance serving Rozelle and the Inner West. Quality work you can trust.</p>
+        <div class="ft-contact-links">
+          <a href="tel:+61400123456" aria-label="Call 0400 123 456">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.89 9.11a19.79 19.79 0 01-3.07-8.67A2 2 0 012.81 2.5h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 10.14a16 16 0 006 6l1-1.06a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            0400 123 456
+          </a>
+          <a href="https://maps.google.com/?q=Unit+5/68+Victoria+Road+Rozelle+NSW+2039" target="_blank" rel="noopener noreferrer" aria-label="Get directions">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Unit 5/68 Victoria Road, Rozelle NSW 2039
+          </a>
+        </div>
+      </div>
+
+      <div class="ft-col">
+        <h4>Services</h4>
+        <nav class="ft-links" aria-label="Footer services links">
+          <a href="#services">General Mechanical</a>
+          <a href="#services">Logbook Servicing</a>
+          <a href="#services">Diagnostics</a>
+          <a href="#services">Brakes &amp; Suspension</a>
+          <a href="#services">Engine Work</a>
+          <a href="#services">Air Conditioning</a>
+          <a href="#services">Transmission Repairs</a>
+          <a href="#services">Performance Tuning</a>
+        </nav>
+      </div>
+
+      <div class="ft-col">
+        <h4>Opening Hours</h4>
+        <div class="ft-hrs" role="list">
+          <div class="ft-hr" role="listitem"><span class="day">Mon &ndash; Fri</span><span class="time">8:00am &ndash; 5:30pm</span></div>
+          <div class="ft-hr" role="listitem"><span class="day">Saturday</span><span class="time">8:30am &ndash; 12:00pm</span></div>
+          <div class="ft-hr" role="listitem"><span class="day">Sunday</span><span class="off">Closed</span></div>
+          <div class="ft-hr" role="listitem"><span class="day">Public Holidays</span><span class="off">Hours may vary</span></div>
+        </div>
+      </div>
+
+      <div class="ft-col">
+        <h4>Service Areas</h4>
+        <nav class="ft-links" aria-label="Footer service areas">
+          <a href="#contact">Rozelle</a>
+          <a href="#contact">Glebe</a>
+          <a href="#contact">Leichhardt</a>
+          <a href="#contact">Annandale</a>
+          <a href="#contact">Marrickville</a>
+          <a href="#contact">Newtown</a>
+          <a href="#contact">Lilyfield</a>
+          <a href="#contact">Inner West Sydney</a>
+        </nav>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-in">
+        <p class="ft-copy">&copy; <span id="yr"></span> ProShift Mechanics. Design by <a href="https://meridian-studio.com/" target="_blank" rel="noopener noreferrer">Meridian Studio</a>.</p>
+        <p class="ft-seo">Mechanic Rozelle &bull; Auto repairs Rozelle &bull; Car service Inner West &bull; Vehicle diagnostics Sydney &bull; Brake repairs Rozelle &bull; Suspension work Rozelle &bull; Engine repairs Sydney &bull; Professional mechanic Inner West</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Floating call button -->
+<div class="float-call" aria-label="Call ProShift Mechanics">
+  <a href="tel:+61400123456" aria-label="Call 0400 123 456">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <span>0400 123 456</span>
+  </a>
+</div>
+
+
+<script>
+/* ====================================================
+   STICKY HEADER
+   ==================================================== */
+(function () {
+  var hdr = document.getElementById('hdr');
+  function onScroll() { hdr.classList.toggle('stuck', window.scrollY > 10); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
+
+/* ====================================================
+   MOBILE HAMBURGER MENU
+   ==================================================== */
+(function () {
+  var btn  = document.getElementById('hamburger');
+  var menu = document.getElementById('mob-menu');
+  var open = false;
+
+  function toggle() {
+    open = !open;
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    var spans = btn.querySelectorAll('span');
+    spans[0].style.transform = open ? 'translateY(7px) rotate(45deg)' : '';
+    spans[1].style.opacity   = open ? '0' : '';
+    spans[2].style.transform = open ? 'translateY(-7px) rotate(-45deg)' : '';
+  }
+
+  btn.addEventListener('click', toggle);
+
+  menu.querySelectorAll('.mnl, .mob-cta a').forEach(function (a) {
+    a.addEventListener('click', function () { if (open) toggle(); });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (open && !menu.contains(e.target) && !btn.contains(e.target)) toggle();
+  });
+})();
+
+
+/* ====================================================
+   SCROLL-TRIGGERED FADE-UP REVEALS
+   ==================================================== */
+(function () {
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.fu').forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.fu').forEach(function (el) { io.observe(el); });
+})();
+
+
+/* ====================================================
+   FORM VALIDATION & SUBMISSION — NETLIFY FORMS
+   ==================================================== */
+(function () {
+  var form      = document.getElementById('enquiry-form');
+  var success   = document.getElementById('form-ok');
+  var submitBtn = document.getElementById('submit-btn');
+  if (!form) return;
+
+  function showErr(id, show) {
+    var el = document.getElementById(id);
+    if (el) el.classList.toggle('show', show);
+  }
+  function markField(id, err) {
+    var el = document.getElementById(id);
+    if (el) el.classList.toggle('err', err);
+  }
+  function validEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+
+  /* Netlify Forms requires URL-encoded body posted to the page itself */
+  function encode(data) {
+    return Object.keys(data)
+      .map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(data[k]); })
+      .join('&');
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    var name    = document.getElementById('f-name').value.trim();
+    var email   = document.getElementById('f-email').value.trim();
+    var phone   = document.getElementById('f-phone').value.trim();
+    var message = document.getElementById('f-message').value.trim();
+    var vehicle = document.getElementById('f-vehicle').value.trim();
+    var hp      = form.querySelector('[name="bot-field"]').value;
+
+    if (hp) return; /* honeypot triggered — silently ignore */
+
+    var nameOk  = name.length > 0;
+    var emailOk = validEmail(email);
+    var phoneOk = phone.length > 0;
+    var msgOk   = message.length > 0;
+
+    markField('f-name',    !nameOk);  showErr('ferr-name',    !nameOk);
+    markField('f-email',   !emailOk); showErr('ferr-email',   !emailOk);
+    markField('f-phone',   !phoneOk); showErr('ferr-phone',   !phoneOk);
+    markField('f-message', !msgOk);   showErr('ferr-message', !msgOk);
+
+    if (!nameOk || !emailOk || !phoneOk || !msgOk) return;
+
+    submitBtn.disabled    = true;
+    var originalBtnHTML   = submitBtn.innerHTML;
+    submitBtn.textContent = 'Sending\u2026';
+
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: encode({
+        'form-name': 'enquiry',
+        'name':      name,
+        'email':     email,
+        'phone':     phone,
+        'vehicle':   vehicle,
+        'message':   message
+      })
+    })
+    .then(function () {
+      form.style.display = 'none';
+      success.classList.add('show');
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    })
+    .catch(function () {
+      submitBtn.disabled   = false;
+      submitBtn.innerHTML  = originalBtnHTML;
+      alert('Something went wrong. Please call us directly on 0400 123 456.');
+    });
+  });
+})();
+
+
+/* ====================================================
+   COPYRIGHT YEAR
+   ==================================================== */
+(function () {
+  var el = document.getElementById('yr');
+  if (el) el.textContent = new Date().getFullYear();
+})();
+</script>
+
+</body>
+</html>
